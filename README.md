@@ -46,6 +46,7 @@ flipkart_product_analytics_dashboard/
 |--app.py                              # Streamlit dashboard
 |--requirements.txt                    # Python libraries
 |--flipkart_product_analytics.pbix     # Power BI dashboard
+|--flipkart product analytics - Project Documentation.docx    # project documentation
 |--flipkart_product_analytics_ business_insights_report.docx.         # business insights report
 |--README.md.
 ```
